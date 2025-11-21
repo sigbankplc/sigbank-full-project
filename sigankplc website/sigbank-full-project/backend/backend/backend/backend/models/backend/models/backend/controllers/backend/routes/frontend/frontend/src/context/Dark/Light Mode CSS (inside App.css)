@@ -1,0 +1,9 @@
+.dark {
+  background: #0d1b2a;
+  color: white;
+}
+
+.light {
+  background: #ffffff;
+  color: #0d1b2a;
+}

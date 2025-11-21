@@ -1,0 +1,23 @@
+import { Pie } from "react-chartjs-2";
+import { Chart as ChartJS, ArcElement, Tooltip, Legend } from "chart.js";
+
+ChartJS.register(ArcElement, Tooltip, Legend);
+
+const data = {
+  labels: ["Bills", "Shopping", "Food", "Savings"],
+  datasets: [
+    {
+      data: [300, 500, 200, 400],
+      backgroundColor: ["#ff6384", "#36a2eb", "#ffce56", "#4bc0c0"]
+    }
+  ]
+};
+
+export default function Dashboard() {
+  return (
+    <div className="container">
+      <h2>Analytics</h2>
+      <Pie data={data} />
+    </div>
+  );
+}

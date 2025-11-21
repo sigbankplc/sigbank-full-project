@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+    <title>SigBank – Mobile Banking</title>
+
+    <style>
+        /* --------------------
+           GLOBAL STYLES
+        -------------------- */
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #0d1b2a;
+            color: white;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: 92%;
+            margin: auto;
+            max-width: 1200px;
+        }
+
+        /* --------------------
+           HEADER / HERO
+        -------------------- */
+        header {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        header img {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            margin-top: 10px;
+            color: #d4af37;
+        }
+
+        /* --------------------
+           LOGIN CARD
+        -------------------- */
+        .login-card {
+            background: #1b263b;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            margin-top: 25px;
+        }
+
+        .login-card h2 {
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            color: #d4af37;
+        }
+
+        .login-card input {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #e5e5e5;
+        }
+
+        .login-card button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            background: #d4af37;
+            color: #0d1b2a;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* --------------------
+           FEATURES
+        -------------------- */
+        .features {
+            margin-top: 40px;
+        }
+
+        .feature {
+            background: #1b263b;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .feature i {
+            font-size: 1.8rem;
+            color: #d4af37;
+        }
+
+        /* --------------------
+           FOOTER
+        -------------------- */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #cfcfcf;
+            margin-top: 50px;
+        }
+
+        /* --------------------
+           RESPONSIVE
+        -------------------- */
+        @media (min-width: 768px) {
+            header h1 {
+                font-size: 2.4rem;
+            }
+
+            .features {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .features {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            header img {
+                width: 150px;
+            }
+        }
+    </style>
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SigBank – Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="fade">
+
+    <header
+        style="text-align:center; padding:40px 0;">
+        <img src="/mnt/data/sigbank 12.png"
+            width="120">
+        <h1 style="color:#d4af37;">SigBank</h1>
+        <p>Secure • Modern • Digital Banking</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Login</h2>
+            <input type="text"
+                placeholder="Email or Username">
+            <input type="password"
+                placeholder="Password">
+            <button
+                onclick="location.href='dashboard.html'">Login</button>
+
+            <p
+                style="margin-top:15px; text-align:center;">
+                No account? <a href="signup.html"
+                    style="color:#d4af37">Sign
+                    up</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <img src="sigbank 12.png"
+            alt="SigBank Logo">
+        <h1>Welcome to SigBank</h1>
+        <p>Secure • Modern • Digital Banking</p>
+    </header>
+
+    <div class="container">
+
+        <!-- LOGIN CARD -->
+        <div class="login-card">
+            <h2>Sign in to Your Account</h2>
+            <input type="text"
+                placeholder="Username or Email" />
+            <input type="password"
+                placeholder="Password" />
+            <button>Login</button>
+        </div>
+
+        <!-- FEATURES SECTION -->
+        <section class="features">
+            <div class="feature">
+                <i>💳</i>
+                <div>
+                    <h3>Instant Transfers</h3>
+                    <p>Send money quickly and
+                        securely worldwide.</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i>📱</i>
+                <div>
+                    <h3>Mobile Payments</h3>
+                    <p>Pay bills and shop with one
+                        tap.</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i>🔐</i>
+                <div>
+                    <h3>Advanced Security</h3>
+                    <p>Your data and funds are
+                        always protected.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 SigBank • All Rights Reserved
+    </footer>
+
+</body>
+
+</html>
